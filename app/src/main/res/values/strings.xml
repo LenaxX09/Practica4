@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">TSDMH252_CSAAP1P4</string>
+
+    <string name="titulo">Calculadora</string>
+
+    <string name="ingprim">Ingresa tu primer numero</string>
+    <string name="primer"></string>
+
+    <string name="ingseg">Ingresa tu segundo numero</string>
+    <string name="segundo"></string>
+
+
+    <string name="sum">Suma</string>
+    <string name="res">Resta</string>
+    <string name="mul">Multiplicar</string>
+    <string name="div">Dividir</string>
+    <string name="cuad">Cuadrado</string>
+    <string name="pot">Potencia n</string>
+    <string name="raiz">Raiz cuadrada</string>
+    <string name="resul">Resultado</string>
+    <string name="aviso1">(Escribe solo en el primer recuadro el numero que desees)</string>
+    <string name="aviso2">(Primer numero: numero base, Segundo numero: n)</string>
+
+<!--    pantalla2-->
+
+<string name="Resultados">Resultados</string>
+
+
+
+
+</resources>
